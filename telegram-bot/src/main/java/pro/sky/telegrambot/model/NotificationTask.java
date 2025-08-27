@@ -13,7 +13,6 @@ public class NotificationTask {
 
     @Column(name = "chat_id", nullable = false)
     private Long chatId;
-
     @Column(name = "message", nullable = false, columnDefinition = "TEXT")
     private String message;
 
@@ -21,7 +20,6 @@ public class NotificationTask {
     private LocalDateTime notificationDate;
 
     // === Конструкторы ===
-
     public NotificationTask() {
     }
     public NotificationTask(Long chatId, String message, LocalDateTime notificationDate) {
