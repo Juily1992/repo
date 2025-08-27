@@ -1,0 +1,32 @@
+databaseChangeLog:
+  - include:
+        file: db/changelog/changes/create-notification-task-table.yaml
+  - changeSet:
+      id: create-notification-task-table
+      author: you
+      changes:
+        - createTable:
+            tableName: notification_task
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: chat_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: message
+                  type: TEXT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: notification_date
+                  type: TIMESTAMP
+                  constraints:
+                    nullable: false
