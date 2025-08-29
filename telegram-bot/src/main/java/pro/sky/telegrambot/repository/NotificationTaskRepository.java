@@ -10,7 +10,6 @@ import java.util.List;
 @Repository
 public interface NotificationTaskRepository extends JpaRepository<NotificationTask, Long> {
 
-
     // Найти все напоминания для конкретного чата в определённое время
     List<NotificationTask> findByChatIdAndNotificationDate(Long chatId, LocalDateTime notificationDate);
 

@@ -26,7 +26,6 @@ import org.springframework.scheduling.annotation.Scheduled;
 
 @Service
 public class TelegramBotUpdatesListener extends TelegramLongPollingBot {
-
     private Logger logger = LoggerFactory.getLogger(TelegramBotUpdatesListener.class);
 
     @Autowired
